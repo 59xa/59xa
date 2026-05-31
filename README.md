@@ -1,4 +1,10 @@
-## Hi there 👋
+## i make things
+
+[**DynamicWin-Legacy**](https://github.com/59xa/DynamicWin-Legacy)
+
+[**reconnect**](https://github.com/59xa/reconnect-mod-reloaded)
+
+[**Vibrance**](https://github.com/project-vibrance)
 
 <!--
 **59xa/59xa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
